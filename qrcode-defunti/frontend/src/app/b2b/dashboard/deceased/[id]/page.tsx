@@ -341,31 +341,18 @@ export default function DeceasedDetailPage() {
           <div className="bg-white rounded-lg shadow p-8 mb-8">
             <h2 className="text-xl font-bold mb-6">Servizi Disponibili</h2>
             <p className="text-sm text-gray-600 mb-4">
-              Seleziona i servizi che i familiari potranno ordinare per questo defunto.
+              Servizi che i familiari potranno ordinare per questo defunto.
             </p>
             <div className="space-y-4">
               {services.map(service => (
-                <div key={service.id} className="flex items-start p-4 border border-gray-200 rounded-lg hover:bg-gray-50">
-                  <input
-                    type="checkbox"
-                    id={`service-${service.id}`}
-                    checked={(formData.available_service_ids || []).includes(service.id)}
-                    onChange={() => toggleService(service.id)}
-                    disabled={!isEditing}
-                    className="mt-1 mr-4 w-4 h-4"
-                  />
-                  <label
-                    htmlFor={`service-${service.id}`}
-                    className="flex-1 cursor-pointer"
-                  >
-                    <div className="font-semibold">{service.name}</div>
-                    {service.description && (
-                      <p className="text-sm text-gray-600">{service.description}</p>
-                    )}
-                    <div className="text-lg font-bold text-blue-600 mt-1">
-                      €{service.price.toFixed(2)}
-                    </div>
-                  </label>
+                <div key={service.id} className="p-4 border border-gray-200 rounded-lg hover:bg-gray-50">
+                  <div className="font-semibold">{service.name}</div>
+                  {service.description && (
+                    <p className="text-sm text-gray-600">{service.description}</p>
+                  )}
+                  <div className="text-lg font-bold text-blue-600 mt-1">
+                    €{service.price.toFixed(2)}
+                  </div>
                 </div>
               ))}
             </div>

@@ -81,4 +81,18 @@ PREDEFINED_SERVICES = [
         "price": 0.00,
         "image_url": None,
     },
+    {
+        "name": "Candela Commemorativa",
+        "category": ServiceCategory.CANDLES,
+        "description": "Candela accesa in memoria del defunto",
+        "price": 15.00,
+        "image_url": None,
+    },
+    {
+        "name": "Pulizia e Preparazione Bara",
+        "category": ServiceCategory.PHOTO_VIDEO,
+        "description": "Servizio completo di pulizia e preparazione",
+        "price": 75.00,
+        "image_url": None,
+    },
 ]

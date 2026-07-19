@@ -89,12 +89,20 @@ export default function DashboardPage() {
       <div className="max-w-7xl mx-auto px-4 py-8">
         <div className="flex justify-between items-center mb-8">
           <h2 className="text-3xl font-bold">I Tuoi Defunti</h2>
-          <Link
-            href="/b2b/dashboard/deceased/new"
-            className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition"
-          >
-            + Aggiungi Defunto
-          </Link>
+          <div className="flex gap-4">
+            <Link
+              href="/b2b/dashboard/services"
+              className="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition"
+            >
+              ⚙️ Gestione Servizi
+            </Link>
+            <Link
+              href="/b2b/dashboard/deceased/new"
+              className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition"
+            >
+              + Aggiungi Defunto
+            </Link>
+          </div>
         </div>
 
         {deceased.length === 0 ? (
