@@ -1,0 +1,25 @@
+{
+  "name": "qrcode-defunti",
+  "version": "0.1.0",
+  "description": "Platform for funeral homes and families - QR code based service ordering",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "node backend/dist/server.js",
+    "db:migrate": "cd backend && npm run migrate",
+    "db:seed": "cd backend && npm run seed"
+  },
+  "keywords": [
+    "funeral",
+    "qr-code",
+    "digital-services",
+    "italy"
+  ],
+  "author": "Giovanni Martone",
+  "license": "MIT"
+}
